@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant Website</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="help.html">Help</a>
+        </div>
+    </div>
+        <!-- SECONDARY BAR -->
+    <div class="secondary-bar">
+        <!-- LOGO -->
+        <div class="logo">
+        <h1><span class="gold">Book</span><span class="black">mytable</span>
+        </h1>
+        <p>Never wait for your meal</p>
+        </div>
+        <!-- SEARCH -->
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+        <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        </div>
+        <!-- PROFILE SECTION -->
+      <div class="profile-section">
+        <div class="profile-icons">
+            <i class="fa-regular fa-bell"></i>
+            <a href="wishlist.html">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+            <a href="contact.html">
+            <i class="fa-solid fa-headset"></i>
+            </a>
+        </div>
+            <img src="images/profile.jpg" alt="Profile">
+        </div>
+    </div>
+     <!-- RESERVATION HEADER -->
+    <section class="reservation-header">
+        <h1>Reservation Table</h1>
+    </section>
+
+    <!-- ================= PAYMENT SECTION ================= -->
+
+<section class="payment-section" id="paymentSection">
+
+    <!-- LEFT IMAGE -->
+
+    <div class="payment-image" id="paymentImage">
+
+        <img src="images/payment.jpg" alt="Payment">
+
+    </div>
+
+    <!-- RIGHT CONTENT -->
+
+    <div class="payment-content">
+
+    <div class="payment-dropdown">
+
+     <div class="payment-header" id="paymentToggle">
+
+                <h2>Payment Selection</h2>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </div>
+
+            <!-- PAYMENT OPTIONS -->
+
+            <div class="payment-options" id="paymentOptions" >
+
+                <label class="payment-card">
+
+                    <input type="radio" name="payment"  id="creditCardOption" >
+
+                    <span>Credit Card</span>
+
+                </label>
+
+                <label class="payment-card">
+
+                    <input type="radio" name="payment"   >
+
+                    <span>Debit Card</span>
+
+                </label>
+
+                <label class="payment-card">
+
+                    <input type="radio" name="payment"  >
+
+                    <span>GooglePay</span>
+
+                </label>
+
+                <label class="payment-card">
+
+                    <input type="radio" name="payment" >
+
+                    <span>UPI</span>
+
+                </label>
+            </div>
+        </div>
+
+    <!-- CREDIT CARD FORM -->
+
+        <div class="credit-card-form" id="creditCardForm">
+
+            <div class="card-input-row">
+
+                <div class="card-group">
+
+                    <label>Card Holder Name</label>
+
+                    <input type="text">
+
+                </div>
+
+                <div class="card-group">
+
+                    <label>Card Number</label>
+
+                    <input type="text">
+
+                </div>
+
+            </div>
+
+            <div class="card-input-row">
+
+                <div class="card-group">
+
+                    <label>Expiry Date</label>
+
+                    <input type="text">
+
+                </div>
+
+                <div class="card-group">
+
+                    <label>CVV</label>
+
+                    <input type="text">
+
+                </div>
+
+            </div>
+
+            <!-- BUTTON -->
+
+           <a href="reservation_confirm.html" class="pay-btn">
+                Proceed
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+   
+<!-- FOOTER -->
+<footer class="footer">
+    <!-- TOP FOOTER -->
+    <div class="footer-top">
+        <!-- COLUMN 1 -->
+        <div class="footer-column">
+            <h2>Company</h2>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Customer Reviews</a>
+            <a href="#">Add Your Restaurant</a>
+        </div>
+        <!-- COLUMN 2 -->
+        <div class="footer-column">
+            <h2>Policy Info</h2>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Cookies Policy</a>
+            <a href="#">Cancellation Policy</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <!-- COLUMN 3 -->
+        <div class="footer-column">
+            <h2>Cities</h2>
+            <a href="#">Chennai</a>
+            <a href="#">Bangalore</a>
+            <a href="#">Hyderabad</a>
+            <a href="#">Mumbai</a>
+        </div>
+        <!-- COLUMN 4 -->
+        <div class="footer-column">
+            <h2>Help</h2>
+            <a href="#">Booking Status</a>
+            <a href="#">Add Restaurant</a>
+        </div>
+    </div>
+    <!-- LINE -->
+    <div class="footer-line"></div>
+    <!-- MIDDLE LINKS -->
+    <div class="footer-middle">
+        <div class="middle-column">
+            <p>Restaurant in Chennai</p>
+            <p>Restaurant in Pune</p>
+        </div>
+        <div class="middle-column">
+            <p>Restaurant in Bangalore</p>
+            <p>Restaurant in Kolkata</p>
+        </div>
+        <div class="middle-column">
+            <p>Restaurant in Hyderabad</p>
+            <p>Restaurant in Mumbai</p>
+        </div>
+    </div>
+</footer>
+
+    <!-- BOTTOM FOOTER -->
+<section class="bottom-footer">
+    <!-- COPYRIGHT -->
+    <h2>
+        © 2025 Book My Table.Co.in. All rights reserved.
+    </h2>
+    <!-- SOCIAL ICONS -->
+    <div class="social-icons">
+        <img src="images/facebook.png" alt="">
+        <img src="images/instagram.png" alt="">
+        <img src="images/twitter.png" alt="">
+    </div>
+    <!-- CONTACT INFO -->
+    <div class="bottom-contact">
+        <div class="bottom-row">
+            <img src="images/call.png" alt="">
+            <p>(123) 8940-985498</p>
+        </div>
+        <div class="bottom-row">
+            <img src="images/mail.png" alt="">
+            <p>Info@Bookmytable.com</p>
+        </div>
+        <div class="bottom-row">
+            <img src="images/location.png" alt="">
+            <p>Chennai 54375387</p>
+        </div>
+    </div>
+</section>
+
+</div>
+</body>
+<script src="script.js"></script>
+</html>

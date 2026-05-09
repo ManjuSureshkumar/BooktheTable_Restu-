@@ -1,0 +1,1653 @@
+/* ================= COLLECTION SECTION (collection.html) STARTS================= */
+:root {
+      --gold:       #B89C65;
+      --gold-light: #D2C5B3;
+      --cream:      #F5EBDD;
+      --bg-light:   #FDF8F2;
+      --dark:       #1E1E1E;
+      --text:       #000000;
+      --white:      #FFFFFF;
+      --charcoal:   #2E2E2E;
+    }
+
+.collection-section{
+    width:100%;
+    padding:60px 24px;
+    background:#F5EFE6;
+}
+
+/* GRID */
+
+.collection-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:25px;
+}
+
+/* CARD */
+
+.collection-card{
+    background:#FFFFFF;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+    cursor:pointer;
+}
+.collection-card:hover{
+    transform:translateY(-8px);
+}
+
+/* IMAGE */
+
+.collection-card img{
+    width:100%;
+    border-radius:15px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+/* TITLE */
+
+.collection-card h2{
+    text-align:center;
+    margin-top:25px;
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    color:#000000;
+    letter-spacing:0.01em;
+}
+
+/* TEXT */
+
+.collection-card p{
+    text-align:center;
+    margin-top:25px;
+    margin-bottom:25px;
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:300;
+    color:#000000;
+    letter-spacing:0.01em;
+}
+
+/* ***************COLLECTION SECTION ENDS**************** */
+
+/* ================= RESERVATION SECTION (reservation.html)STARTS================= */
+.wishlist-btn{
+    border:none;
+    background:none;
+    cursor:pointer;
+}
+
+.wishlist-heart.fa-solid{
+    color:#B89C65;
+}
+
+.restaurant-section{
+    width:100%;
+    padding:40px 0;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* CARD */
+.restaurant-card{
+    width:100%;
+    max-width:1440px;
+    height:295px;
+    background:#FFFFFF;
+    border-radius:10px;
+    display:flex;
+    overflow:hidden;
+    margin:auto;
+}
+
+/* IMAGE */
+.restaurant-card img{
+    width:50%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* CONTENT */
+.restaurant-content{
+    width:50%;
+    padding:40px 35px;
+    position:relative;
+}
+
+/* TOP ROW */
+
+.top-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* TITLE */
+.top-row h2{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    color:#000000;
+    letter-spacing:0.05em;
+}
+
+/* HEART */
+
+.top-row i{
+    font-size:28px;
+    color:#B89C65;
+    cursor:pointer;
+}
+
+/* LOCATION */
+
+.restaurant-content h3{
+    margin-top:8px;
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:400;
+    color:#000000;
+    letter-spacing:0.05em;
+}
+
+/* DESCRIPTION */
+
+.restaurant-content p{
+    margin-top:2px;
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:400;
+    line-height:45px;
+    color:#000000;
+    letter-spacing:0.05em;
+}
+
+/* LINE */
+
+.restaurant-line{
+    width:100%;
+    height:1px;
+    background:#000000;
+    margin-top:18px;
+}
+
+/* PRICE + STAR */
+
+.price-star{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:10px;
+}
+
+.price{
+    font-size:22px;
+    font-weight:600;
+    color:#B89C65;
+}
+/*RESTAURANT LINK */
+
+.restaurant-link{
+    display:flex;
+    width:100%;
+    height:100%;
+    text-decoration:none;
+    color:inherit;
+}
+/* ***************RESERVATION SECTION ENDS**************** */
+
+/* ================= RESTAURANT OVERVIEW STARTS(res_overview.html)================= */
+
+
+.restaurant-overview{
+    width:100%;
+    padding:40px 0 0 0;
+    display:flex;
+    flex-direction:column;
+    margin: 0;
+    gap:0;
+    
+       
+}
+
+/* OVERVIEW CARD */
+.overview-card{
+    width:100%;
+    max-width:1445px;
+    min-height:424px;
+    background:#FFFFFF;
+    overflow:hidden;
+    display:flex;
+    margin:0 auto;
+}
+
+/* IMAGE SECTION */
+
+.overview-image{
+    width:50%;
+}
+
+.overview-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* CONTENT SECTION */
+
+.overview-content{
+    width:50%;
+    padding:45px 40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+/* RESTAURANT TITLE */
+
+.overview-content h2{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    line-height:45px;
+    letter-spacing:0.05em;
+    color:#000000;
+}
+
+/* LOCATION */
+
+.overview-location{
+    margin-top:12px;
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:500;
+    line-height:36px;
+    letter-spacing:0.05em;
+    color:#2E2E2E;
+}
+
+/* DESCRIPTION */
+
+.overview-description{
+    margin-top:35px;
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:300;
+    line-height:45px;
+    letter-spacing:0.05em;
+    color:#000000;
+}
+
+/* OVERVIEW ICON */
+.overview-icon{
+    margin-bottom:25px;
+}
+
+.overview-icon img{
+    width:28px;
+    height:28px;
+    object-fit:contain;
+    /* CHANGE ICON COLOR */
+    filter: invert(52%) sepia(18%) saturate(812%) hue-rotate(9deg) brightness(78%) contrast(90%);
+}
+
+/* DIVIDER LINE */
+
+.overview-line{
+    width:100%;
+    height:1px;
+    background:#000000;
+    margin-top:30px;
+}
+
+/* BOTTOM ROW */
+
+.overview-bottom{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* RATING */
+
+.overview-rating{
+    font-family:'Poppins',sans-serif;
+    font-size:22px;
+    font-weight:600;
+    color:#B89C65;
+}
+
+/* STATUS */
+
+.overview-status{
+    font-family:'Poppins',sans-serif;
+    font-size:18px;
+    font-weight:500;
+    color:green;
+}
+
+/* MENU & OVERVIEW TABS */
+.overview-menu-section{
+    width:100%;
+    max-width:1447px;
+    height:85px;
+    display:flex;
+    margin:0 auto;
+    padding:0;
+}
+
+/* BOTH TABS */
+.overview-tab,
+.menu-tab{
+    width:50%;
+    height:85px;
+    background:#FFFFFF;
+    border:1px solid #000000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    cursor:pointer;
+}
+
+/* TAB TEXT */
+
+.overview-tab h2,
+.menu-tab h2{
+    font-family:'Poppins',sans-serif;
+    font-size:25px;
+    font-weight:500;
+    line-height:45px;
+    letter-spacing:0.05em;
+    color:#000000;
+}
+
+/* HIDE MENU FIRST */
+
+ 
+
+/* ACTIVE TAB */
+.active-tab::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:8px;
+    background:#B89C65;
+    border-radius:2px;
+}
+
+/* RESTAURANT DETAILS */
+.restaurant-details{
+    width:100%;
+    max-width:1440px;
+    background:#FFFFFF;
+    margin:auto;
+    padding:55px 50px;
+    display:flex;
+    justify-content:space-between;
+    gap:120px;
+}
+
+/* LEFT SIDE */
+
+.details-left{
+    width:55%;
+    display:flex;
+    flex-direction:column;
+}
+
+/* RIGHT SIDE */
+
+.details-right{
+    width:35%;
+    display:flex;
+    flex-direction:column;
+}
+
+/* MAIN TITLE */
+
+.details-title{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    color:#000000;
+    margin-bottom:45px;
+    letter-spacing:0.05em;
+}
+
+/* INFO BLOCK */
+
+.info-block{
+    margin-bottom:35px;
+}
+
+/* HEADING */
+
+.info-block h2{
+    font-family:'Poppins',sans-serif;
+    font-size:25px;
+    font-weight:500;
+    line-height:45px;
+    letter-spacing:0.05em;
+    color:#2E2E2E;
+    margin-bottom:8px;
+}
+
+/* TEXT */
+
+.info-block p{
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:400;
+    line-height:42px;
+    letter-spacing:0.05em;
+    color:#000000;
+}
+
+/* ICON TEXT */
+
+.icon-text{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.icon-text i{
+    font-size:18px;
+    color:#B89C65;
+    margin-top:12px;
+}
+
+/* DIVIDER */
+
+.details-line{
+    width:100%;
+    height:1px;
+    background:#D9D9D9;
+    margin:10px 0 20px;
+}
+
+/* COST TEXT */
+
+.cost-text{
+    color:#B89C65 !important;
+    font-weight:700 !important;
+}
+
+/* BUTTON */
+.reserve-btn{
+    width:100%;
+    height:68px;
+    margin-top:25px;
+    border:none;
+    border-radius:5px;
+    background:#B89C65;
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:400;
+    color:#FFFFFF;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+}
+
+/* MAP FIX */
+
+.restaurant-map{
+    width:100%;
+    height:260px;
+    margin-top:10px;
+    overflow:hidden;
+    position:relative;   /* IMPORTANT */
+    border-radius:6px;
+}
+
+/* MAP IMAGE */
+
+.restaurant-map .map-img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* CONTACT DETAILS OVER MAP */
+
+.restaurant-map .contact-info{
+    position:absolute;
+    top:20px;
+    left:25px;
+    bottom:auto;
+    display:flex;
+    flex-direction:column;
+    text-align: center;
+    justify-content: center;
+    gap:14px;
+}
+
+/* ROW */
+
+.restaurant-map .info-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+/* ICON */
+
+.restaurant-map .info-row img{
+    width:28px;
+    height:28px;
+    object-fit:contain;
+}
+
+/* TEXT */
+
+.restaurant-map .info-row p{
+    font-family:'Poppins',sans-serif;
+    font-size:18px;
+    font-weight:500;
+    color:#B89C65;
+    line-height:1.4;
+}
+
+/* HIDE MENU FIRST */
+
+/* ================= FOOD TABS ================= */
+
+.food-tabs{
+    width:100%;
+    max-width:1440px;
+    margin:40px auto;
+    background:#FFFFFF;
+    padding:10px;
+    border-radius:10px;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+/* TAB BUTTON */
+
+.food-tab{
+    border:none;
+    background:transparent;
+    padding:25px 40px;
+    border-radius:16px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:600;
+    letter-spacing:0.1em;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* ACTIVE TAB */
+
+.active-food-tab{
+    background:#B89C65;
+    color:#FFFFFF;
+}
+
+/* ================= FOOD CARDS ================= */
+
+.food-container{
+    width:100%;
+    max-width:1440px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+    margin-bottom: 20px;
+}
+
+/* ================= FOOD CARD ================= */
+
+.food-card{
+    width:447px;
+    height:492px;
+    background:#FFFFFF;
+    border-radius:15px;
+    position:relative;
+    overflow:hidden;
+}
+
+/* IMAGE */
+
+.food-image{
+    width:100%;
+    height:300px;
+}
+
+.food-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* HEART ICON */
+
+.wishlist-icon{
+    position:absolute;
+    top:325px;
+    right:15px;
+}
+
+.wishlist-icon i{
+    font-size:32px;
+    color:#B89C65;
+    cursor:pointer;
+}
+
+/* CONTENT */
+
+.food-details{
+    width:250px;
+    margin:auto;
+    margin-top:30px;
+
+}
+
+/* TITLE */
+
+.food-details h2{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    line-height:20px;
+    letter-spacing:0.01em;
+    color:#000000;
+}
+
+/* PRICE */
+
+.food-price{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-top:20px;
+}
+
+.food-price i{
+    font-size:24px;
+    color:rgba(0,0,0,0.81);
+}
+
+.food-price span{
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:400;
+    color:#000000;
+}
+
+/* BUTTON */
+
+.add-btn{
+    width:220px;
+    height:55px;
+    margin-top:20px;
+    
+    border:none;
+    border-radius:5px;
+
+    background:#B89C65;
+    color:#FFFFFF;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:400;
+
+    cursor:pointer;
+}
+
+/* ***************RESTAURANT OVERVIEW ENDS**************** */
+
+
+/* ================= NEW RESERVATION SECTION STARTS(new_reserve.html) ================= */
+ 
+.reservation-header{
+    width:100%;
+    max-width:1440px;
+    height:159px;
+    margin:auto;
+    background:#B89C65;
+    border:1px solid rgba(0,0,0,0.51);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* TITLE */
+.reservation-header h1{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    line-height:20px;
+    color:#FFFFFF;
+}
+
+/* RESERVATION FORM SECTION */
+.reservation-form-section{
+    width:100%;
+    max-width:1445px;
+    background:#FFFFFF;
+
+    margin:auto;
+    padding:90px 100px;
+}
+
+/* FORM GRID */
+.reservation-form{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:70px 120px;
+}
+
+/* FORM GROUP */
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+/* LABEL */
+.form-group label{
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:500;
+    color:#B89C65;
+
+    margin-bottom:18px;
+}
+
+/* INPUT + SELECT */
+.form-group input{
+    width:100%;
+    max-width:487px;
+    height:58px;
+
+    border:none;
+    outline:none;
+
+    border-radius:9px;
+
+   
+    border:2px solid #B89C65;
+    padding:0 20px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:500;
+
+    color:#FFFFFF;
+}
+
+.form-group input::placeholder{
+    color:#FFFFFF;
+}
+
+/* SELECT */
+.select-wrapper{
+    position:relative;
+    width:100%;
+    max-width:487px;
+}
+
+.select-wrapper select{
+    width:100%;
+    height:58px;
+
+    border:none;
+    outline:none;
+
+    border-radius:9px;
+
+  
+    border: 2px solid #B89C65;
+    padding:0 20px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:500;
+
+    appearance:none;
+    cursor:pointer;
+}
+
+/* OPTIONS */
+
+.select-wrapper select option{
+    background:#FFFFFF;
+    color:#B89C65;
+}
+
+/* ICON */
+
+.select-wrapper i{
+    position:absolute;
+
+    right:20px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:black;
+    font-size:18px;
+
+    pointer-events:none;
+}
+
+/* BUTTON */
+
+.submit-btn{
+    width:407px;
+    height:75px;
+
+    margin:80px auto 0;
+
+    background:#B89C65;
+
+    border-radius:10px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:600;
+
+    color:#FFFFFF;
+
+    cursor:pointer;
+
+    text-decoration:none;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ***************NEW RESERVATION ENDS************* */
+
+/* ================= PAYMENT SECTION STARTS(payment_page.html)================= */
+
+ 
+.payment-section{
+    width:100%;
+    max-width:1447px;
+    height:780px;
+
+    margin:auto;
+
+    background:#FFFFFF;
+
+    display:flex;
+    overflow:hidden;
+}
+
+.payment-image{
+    width:38%;
+    height:100%;
+    
+}
+
+.payment-image img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+    display:block;
+}
+
+.payment-content{
+    width:62%;
+
+    padding:80px 90px;
+}
+
+.payment-dropdown{
+    margin-top:40px;
+}
+
+/* HEADER */
+
+.payment-header{
+    width:500px;
+    height:70px;
+
+    border:2px solid #B89C65;
+    border-radius:10px;
+
+    padding:0 25px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    cursor:pointer;
+}
+
+/* HEADER TITLE */
+
+.payment-header h2{
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:600;
+
+    color:#000000;
+}
+
+/* ICON */
+
+.payment-header i{
+    font-size:18px;
+    color:#000000;
+}
+
+.payment-options{
+    width:500px;
+
+    margin-top:20px;
+
+    display:none;
+    flex-direction:column;
+
+    gap:20px;
+}
+
+/* PAYMENT CARD */
+
+.payment-card{
+    width:100%;
+    height:75px;
+
+    border:1px solid #D9D9D9;
+    border-radius:12px;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 25px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* HOVER */
+
+.payment-card:hover{
+    border-color:#B89C65;
+}
+
+/* RADIO */
+
+.payment-card input{
+    width:22px;
+    height:22px;
+
+    accent-color:#B89C65;
+
+    cursor:pointer;
+}
+
+/* TEXT */
+
+.payment-card span{
+    margin-left:20px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:22px;
+    font-weight:500;
+
+    color:#000000;
+}
+
+.credit-card-form{
+    margin-top:50px;
+
+    display:none;
+    flex-direction:column;
+
+    gap:40px;
+}
+
+/* ROW */
+
+.card-input-row{
+    display:flex;
+    gap:80px;
+}
+
+/* GROUP */
+
+.card-group{
+    display:flex;
+    flex-direction:column;
+}
+
+/* LABEL */
+
+.card-group label{
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:500;
+
+    margin-bottom:18px;
+}
+
+/* INPUT */
+
+.card-group input{
+    width:355px;
+    height:55px;
+
+    border:2px solid #C8A96B;
+    border-radius:10px;
+
+    padding:0 20px;
+
+    outline:none;
+
+    font-size:18px;
+}
+
+/* BUTTON */
+.pay-btn{
+    width:180px;
+    height:65px;
+
+    margin:40px auto 0;
+
+    border:none;
+    border-radius:8px;
+
+    background:#B89C65;
+
+    font-family:'Poppins',sans-serif;
+    font-size:22px;
+    font-weight:500;
+
+    color:#FFFFFF;
+
+    cursor:pointer;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+}
+/* ***************PAYMENT SECTION ENDS************* */
+
+/* ================= RESERVATION CONFIRM SECTION(reservation_confirm.html)================= */
+.confirm-section{
+    width:100%;
+    max-width:1445px;
+
+    margin:auto;
+    padding:80px 20px;
+
+    background:#F5EFE6;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+/* SUCCESS ICON */
+
+.confirm-icon{
+    width:100px;
+    height:100px;
+
+    border-radius:50%;
+
+    background:#B89C65;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CHECK ICON */
+
+.confirm-icon i{
+    font-size:42px;
+    color:#FFFFFF;
+}
+
+/* TITLE */
+
+.confirm-section h1{
+    margin-top:35px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+
+    letter-spacing:0.05em;
+
+    color:#000000;
+}
+
+/* TEXT */
+
+.confirm-text{
+    margin-top:20px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:400;
+
+    color:#000000;
+}
+
+/* EMAIL */
+
+.confirm-email{
+    margin-top:50px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:500;
+
+    line-height:42px;
+    letter-spacing:0.05em;
+
+    color:#000000;
+}
+
+/* IMAGE */
+
+.confirm-image{
+    width:100%;
+    max-width:1445px;
+
+    margin:auto;
+}
+
+.confirm-image img{
+    width:100%;
+    height:486px;
+
+    object-fit:cover;
+    display:block;
+}
+/* ***************RESERVATION CONFIRM SECTION ENDS************* */
+
+/* ================= BLOG SECTION(blog.html)================= */
+.blog_title{
+    text-align: center;
+    padding: 20px 0 35px;
+}
+
+.blog_title h2{
+    font-family: 'Source Serif 4', sans-serif;
+    font-size: 32px;
+    font-weight:600;
+    letter-spacing: 0.05em;
+}
+
+.blog_title p{
+    margin-top: 10px;
+    font-family: 'Source Serif 4', sans-serif;
+    font-size: 24px;
+    font-weight:400;
+    letter-spacing: 0.05em;
+    line-height: 35px;
+}
+
+.blog-content{
+    padding:25px 30px 40px;
+}
+
+.blog-content p{
+    font-family:'Source Serif 4',serif;
+    font-size:24px;
+    line-height:30px;
+    letter-spacing: 1px;
+    color:#000000;
+    font-weight: 400;
+}
+
+.blog-banner{
+    width:100%;
+    margin-bottom:40px;
+}
+
+.blog-banner img{
+    width:100%;
+    height:608px;
+    object-fit:cover;
+    display:block;
+    border-radius:10px;
+}
+
+/* ***************BLOG SECTION ENDS************* */
+
+/* ================= ABOUT SECTION(about.html)================= */
+
+.about-section{
+    width:100%;
+    max-width:1440px;
+    margin:auto;
+    padding:60px 40px;
+    background:#F5EBDD;
+}
+
+/* TITLE */
+
+.about-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.about-title h1{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    letter-spacing:0.2em;
+    color:#000000;
+}
+
+/* CONTENT */
+
+.about-content{
+    width:100%;
+}
+
+.about-content p{
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:400;
+    line-height:40px;
+    letter-spacing:0.05em;
+    color:#000000;
+
+    margin-bottom:50px;
+}
+
+/* ***************ABOUT SECTION ENDS************* */
+
+/* ================= CONTACT SECTION(contact.html)================= */
+ 
+
+.contact-section{
+    width:100%;
+    max-width:1440px;
+    margin:auto;
+    padding:40px 0 80px;
+    background:#F5EBDD;
+}
+
+/* HEADING */
+
+.contact-heading{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:18px;
+
+    margin-bottom:50px;
+}
+
+.contact-heading h1{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+    letter-spacing:0.2em;
+    color:#000000;
+}
+
+/* ICON */
+
+.contact-icon img{
+    width:32px;
+    height:32px;
+    object-fit:contain;
+
+    filter: invert(52%) sepia(18%) saturate(812%)
+            hue-rotate(9deg) brightness(78%)
+            contrast(90%);
+}
+
+/* CONTACT BOX */
+
+.contact-box{
+    width:100%;
+    max-width:1121px;
+    min-height:575px;
+
+    margin:auto;
+    padding:50px 55px;
+
+    background:#FFFFFF;
+    border-radius:33px;
+}
+
+/* FORM */
+
+.contact-form{
+    display:flex;
+    justify-content:space-between;
+    gap:80px;
+}
+
+/* BOTH SIDES */
+
+.form-left,
+.form-right{
+    width:48%;
+}
+
+/* INPUT GROUP */
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:45px;
+}
+
+/* LABEL */
+
+.input-group label{
+    margin-bottom:18px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:400;
+    letter-spacing:0.03em;
+
+    color:#000000;
+}
+
+/* INPUT */
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+
+    border:2px solid #D9D9D9;
+    border-radius:9px;
+
+    padding:15px 20px;
+
+    font-size:18px;
+    font-family:'Poppins',sans-serif;
+
+    outline:none;
+}
+
+/* INPUT HEIGHT */
+
+.input-group input{
+    height:55px;
+}
+
+/* TEXTAREA */
+
+.input-group textarea{
+    height:150px;
+    resize:none;
+}
+
+/* SUPPORT TITLE */
+
+.support-title{
+    margin-top:20px;
+    margin-bottom:20px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:600;
+    letter-spacing:0.05em;
+
+    color:#000000;
+}
+
+/* SUPPORT ROW */
+
+.support-row{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.support-row img{
+    width:48px;
+    height:48px;
+}
+
+.support-row p{
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:500;
+    letter-spacing:0.03em;
+
+    color:#000000;
+}
+
+/* BUTTON */
+
+.contact-submit-btn{
+    width:212px;
+    height:88px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#B89C65;
+    color:#FFFFFF;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:400;
+
+    cursor:pointer;
+
+    margin-top:10px;
+}
+
+.submit-area{
+    position:relative;
+    margin-top:10px;
+}
+
+.success-message{
+    display:none;
+
+    font-family:'Poppins',sans-serif;
+    font-size:24px;
+    font-weight:600;
+
+    color:var(--gold);
+}
+
+.banner{
+    width:100%;
+    height:550px;
+    background:url('images/banner.jpg') center/cover no-repeat;
+}
+
+/* ***************CONTACT SECTION ENDS************* */
+
+
+/* ================ HELP SECTION ENDS (help.html) ================ */
+
+/* ══════════════════════════════
+       NEED HELP INTRO
+    ══════════════════════════════ */
+    .help-intro {
+      background: var(--cream);
+      padding: 36px 66px 32px;
+    }
+    .help-intro h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 32px;
+      font-weight: 600;
+      color: #000;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .help-intro p {
+      font-family: 'Poppins', sans-serif;
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 1.6;
+      color: #000;
+      max-width: 1320px;
+    }
+
+    /* ══════════════════════════════
+       HERO IMAGE (support team)
+    ══════════════════════════════ */
+    .help-hero {
+      width: 100%;
+      height: 420px;
+      overflow: hidden;
+    }
+    .help-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    /* ══════════════════════════════
+       CONTACT INFO SECTION
+    ══════════════════════════════ */
+    .help-contact-section {
+      background: var(--cream);
+      padding: 50px 36px 60px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 40px 0;
+    }
+
+    /* ── COL 1: Logo + Head Office ── */
+    .col-office {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-left: 10px;
+    }
+    .col-office .mini-logo .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+    .col-office .mini-logo .brand .gold { color: var(--gold); }
+    .col-office .mini-logo .brand .blk  { color: #000; }
+    .col-office .mini-logo .tagline {
+      font-size: 12px;
+      color: var(--white);
+      margin-top: 2px;
+    }
+    .office-address h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .office-address p {
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.6;
+      letter-spacing: .05em;
+    }
+
+    /* ── COL 2: Email + WhatsApp ── */
+    .col-email {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+      padding-left: 20px;
+    }
+    .info-block h3 {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .info-block h3 i {
+      font-size: 24px;
+      color: var(--dark);
+    }
+    .info-block p {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.75;
+      letter-spacing: .05em;
+      color: #000;
+    }
+    .whatsapp-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 6px;
+    }
+    .whatsapp-row .wa-icon {
+      width: 52px; height: 52px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .whatsapp-row .wa-icon i { font-size: 26px; color: #fff; }
+    .whatsapp-row p {
+      font-size: 20px;
+      font-weight: 500;
+      letter-spacing: .05em;
+    }
+
+    /* ── COL 3: Branch Supervisor + Director ── */
+    .col-branch {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+      padding-left: 30px;
+    }
+    .branch-block h3 {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .branch-block h3 i { color: var(--gold); font-size: 24px; }
+    .branch-block p {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.75;
+      letter-spacing: .05em;
+    }
+    .branch-block .contact-num {
+      font-size: 22px;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+/* ************ HELP SECTION ENDS ************ */
+
+/* ================== WISHLIST SECTION STARTS(wishlist.html) ================== */

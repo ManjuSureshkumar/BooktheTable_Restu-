@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant Website</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+<style>
+/* CARD */
+
+.wishlist-restaurant-card{
+    width:100%;
+    max-width:1445px;
+    min-height:424px;
+
+    background:#FFFFFF;
+
+    border-radius:10px;
+
+    margin:auto;
+
+    display:flex;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+/* IMAGE */
+
+.wishlist-restaurant-image{
+    width:50%;
+}
+
+.wishlist-restaurant-image img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+    display:block;
+}
+
+/* CONTENT */
+
+.wishlist-restaurant-content{
+    width:50%;
+
+    padding:60px 45px;
+
+    position:relative;
+}
+
+/* HEART */
+
+.wishlist-heart-icon{
+    position:absolute;
+
+    top:28px;
+    right:35px;
+}
+
+.wishlist-heart-icon i{
+    font-size:32px;
+    color:#B89C65;
+}
+
+/* TITLE */
+
+.wishlist-restaurant-content h2{
+    font-family:'Poppins',sans-serif;
+    font-size:32px;
+    font-weight:600;
+
+    line-height:45px;
+    letter-spacing:0.05em;
+
+    color:#000000;
+}
+
+/* LOCATION */
+
+.wishlist-location{
+    margin-top:12px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:500;
+
+    line-height:40px;
+    letter-spacing:0.05em;
+
+    color:#2E2E2E;
+}
+
+/* DESCRIPTION */
+
+.wishlist-description{
+    margin-top:90px;
+
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:300;
+
+    line-height:45px;
+    letter-spacing:0.05em;
+
+    color:#000000;
+}
+
+/* STARS */
+
+.wishlist-stars{
+    position:absolute;
+
+    right:35px;
+    bottom:55px;
+
+    display:flex;
+    gap:6px;
+}
+
+.wishlist-stars i{
+    font-size:22px;
+    color:#F0C419;
+}
+
+/* ADD MORE */
+
+.wishlist-add-more{
+    position:absolute;
+
+    right:35px;
+    bottom:10px;
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    cursor:pointer;
+}
+
+/* TEXT */
+
+.wishlist-add-more span{
+    font-family:'Poppins',sans-serif;
+    font-size:20px;
+    font-weight:400;
+
+    line-height:35px;
+    letter-spacing:0.03em;
+
+    color:#000000;
+}
+
+/* PLUS */
+
+.plus-icon{
+    font-size:28px;
+    font-weight:500;
+}
+
+/* SHOW MORE WRAPPER */
+
+.show-more-wrapper{
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+
+    margin-top:32px;
+    margin-bottom:70px;
+}
+
+/* BUTTON */
+
+.show-more-btn{
+    width:231px;
+    height:61px;
+
+    border:none;
+    border-radius:5px;
+
+    background:#B89C65;
+
+    font-family:'Poppins',sans-serif;
+    font-size:25px;
+    font-weight:500;
+
+    line-height:45px;
+    letter-spacing:0.05em;
+
+    color:#FFFFFF;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+ 
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- TOP NAVBAR -->
+    <div class="top-navbar">
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="help.html">Help</a>
+        </div>
+    </div>
+        <!-- SECONDARY BAR -->
+    <div class="secondary-bar">
+        <!-- LOGO -->
+        <div class="logo">
+        <h1><span class="gold">Book</span><span class="black">mytable</span>
+        </h1>
+        <p>Never wait for your meal</p>
+        </div>
+        <!-- SEARCH -->
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+        <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        </div>
+        <!-- PROFILE SECTION -->
+      <div class="profile-section">
+        <div class="profile-icons">
+            <i class="fa-regular fa-bell"></i>
+            <a href="wishlist.html">
+                <i class="fa-regular fa-heart wishlist-heart"></i>
+            </a>
+            <a href="contact.html">
+            <i class="fa-solid fa-headset"></i>
+            </a>
+        </div>
+            <img src="images/profile.jpg" alt="Profile">
+        </div>
+    </div>
+    
+<!-- WISHLIST PAGE -->
+
+    <h2 class="section-title">
+        Our Wishlist
+    </h2>
+
+    <div class="wishlist-restaurant-card">
+
+    <!-- IMAGE -->
+    <div class="wishlist-restaurant-image">
+
+        <img src="images/review-bg.jpg" alt="Restaurant">
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="wishlist-restaurant-content">
+
+        <!-- HEART -->
+        <div class="wishlist-heart-icon">
+
+            <i class="fa-solid fa-heart"></i>
+
+        </div>
+
+        <!-- TITLE -->
+        <h2>
+            Grant Buffet
+        </h2>
+
+        <!-- LOCATION -->
+        <p class="wishlist-location">
+
+            Upper Ground Floor,
+            East Court,
+            Phoenix Market City,
+            Viman Nagar,
+            Chennai.
+
+        </p>
+
+        <!-- DESCRIPTION -->
+        <p class="wishlist-description">
+
+            North Indian,
+            Mohali,
+            Italian,
+            BBQ
+
+            <br>
+
+            Cost for two :
+            Rs.1000
+
+        </p>
+
+        <!-- STARS -->
+        <div class="wishlist-stars">
+
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <!-- ADD MORE -->
+        <div class="wishlist-add-more">
+
+            <span>Add more</span>
+
+            <span class="plus-icon">+</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="show-more-wrapper">
+
+    <button class="show-more-btn">
+        Show more
+    </button>
+
+</div>
+
+    <h2 class="section-title">
+        Menu Item Wish List
+    </h2>
+
+
+
+
+
+
+
+    <!-- FOOTER -->
+<footer class="footer">
+    <!-- TOP FOOTER -->
+    <div class="footer-top">
+        <!-- COLUMN 1 -->
+        <div class="footer-column">
+            <h2>Company</h2>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Customer Reviews</a>
+            <a href="#">Add Your Restaurant</a>
+        </div>
+        <!-- COLUMN 2 -->
+        <div class="footer-column">
+            <h2>Policy Info</h2>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Cookies Policy</a>
+            <a href="#">Cancellation Policy</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <!-- COLUMN 3 -->
+        <div class="footer-column">
+            <h2>Cities</h2>
+            <a href="#">Chennai</a>
+            <a href="#">Bangalore</a>
+            <a href="#">Hyderabad</a>
+            <a href="#">Mumbai</a>
+        </div>
+        <!-- COLUMN 4 -->
+        <div class="footer-column">
+            <h2>Help</h2>
+            <a href="#">Booking Status</a>
+            <a href="#">Add Restaurant</a>
+        </div>
+    </div>
+    <!-- LINE -->
+    <div class="footer-line"></div>
+    <!-- MIDDLE LINKS -->
+    <div class="footer-middle">
+        <div class="middle-column">
+            <p>Restaurant in Chennai</p>
+            <p>Restaurant in Pune</p>
+        </div>
+        <div class="middle-column">
+            <p>Restaurant in Bangalore</p>
+            <p>Restaurant in Kolkata</p>
+        </div>
+        <div class="middle-column">
+            <p>Restaurant in Hyderabad</p>
+            <p>Restaurant in Mumbai</p>
+        </div>
+    </div>
+</footer>
+
+    <!-- BOTTOM FOOTER -->
+<section class="bottom-footer">
+    <!-- COPYRIGHT -->
+    <h2>
+        © 2025 Book My Table.Co.in. All rights reserved.
+    </h2>
+    <!-- SOCIAL ICONS -->
+    <div class="social-icons">
+        <img src="images/facebook.png" alt="">
+        <img src="images/instagram.png" alt="">
+        <img src="images/twitter.png" alt="">
+    </div>
+    <!-- CONTACT INFO -->
+    <div class="bottom-contact">
+        <div class="bottom-row">
+            <img src="images/call.png" alt="">
+            <p>(123) 8940-985498</p>
+        </div>
+        <div class="bottom-row">
+            <img src="images/mail.png" alt="">
+            <p>Info@Bookmytable.com</p>
+        </div>
+        <div class="bottom-row">
+            <img src="images/location.png" alt="">
+            <p>Chennai 54375387</p>
+        </div>
+    </div>
+</section>
+
+</div>
+</body>
+<script src="script.js"></script>
+</html>

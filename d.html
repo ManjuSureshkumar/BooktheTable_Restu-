@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Wishlist</title>
+
+<!-- GOOGLE FONT -->
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* BODY */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#F5EBDD;
+    font-family:'Poppins',sans-serif;
+}
+
+/* SECTION */
+
+.wishlist-section{
+    width:100%;
+    padding:60px 40px;
+}
+
+/* TITLE */
+
+.section-title{
+    text-align:center;
+
+    font-size:32px;
+    font-weight:600;
+
+    margin-bottom:60px;
+
+    letter-spacing:0.08em;
+}
+
+/* WRAPPER */
+
+.wishlist-wrapper{
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+
+    gap:60px;
+}
+
+/* LEFT */
+
+.wishlist-left{
+    flex:1;
+}
+
+/* CARD */
+
+.wishlist-restaurant-card{
+    width:825px;
+    height:339px;
+
+    background:#FFFFFF;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    position:relative;
+}
+
+/* IMAGE */
+
+.wishlist-restaurant-image{
+    width:447px;
+    height:339px;
+}
+
+.wishlist-restaurant-image img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.wishlist-restaurant-content{
+    flex:1;
+
+    position:relative;
+
+    padding:55px 35px;
+}
+
+/* HEART */
+
+.wishlist-heart-icon{
+    position:absolute;
+
+    top:28px;
+    right:28px;
+}
+
+.wishlist-heart-icon i{
+    font-size:32px;
+    color:#B89C65;
+}
+
+/* TITLE */
+
+.wishlist-food-title{
+    font-size:32px;
+    font-weight:600;
+
+    line-height:20px;
+
+    letter-spacing:0.01em;
+}
+
+/* DESCRIPTION */
+
+.wishlist-food-desc{
+    margin-top:50px;
+
+    font-size:20px;
+    font-weight:300;
+
+    line-height:45px;
+
+    letter-spacing:0.05em;
+}
+
+/* PRICE ROW */
+
+.wishlist-price-row{
+    margin-top:55px;
+
+    display:flex;
+    align-items:center;
+
+    gap:11px;
+}
+
+/* RUPEE */
+
+.wishlist-price-row i{
+    font-size:24px;
+    color:#B89C65;
+}
+
+/* PRICE */
+
+.wishlist-price-row span{
+    font-size:24px;
+    font-weight:700;
+
+    color:#B89C65;
+}
+
+/* ADD MORE */
+
+.wishlist-add-more{
+    position:absolute;
+
+    right:25px;
+    bottom:20px;
+
+    display:flex;
+    align-items:center;
+
+    gap:15px;
+}
+
+/* ADD MORE TEXT */
+
+.wishlist-add-more span{
+    font-size:20px;
+}
+
+/* PLUS */
+
+.plus-icon{
+    font-size:28px;
+}
+
+/* RIGHT */
+
+.order-review-box{
+    width:320px;
+}
+
+/* ORDER TITLE */
+
+.order-review-box h2{
+    font-size:32px;
+    font-weight:600;
+}
+
+/* PRICES */
+
+.review-prices{
+    margin-top:45px;
+}
+
+.review-prices p{
+    font-size:24px;
+    line-height:45px;
+}
+
+/* TOTAL */
+
+.total-price{
+    margin-top:40px;
+
+    font-size:42px;
+    font-weight:700;
+}
+
+.total-price span{
+    color:#B89C65;
+}
+
+/* BUTTON */
+
+.reserve-btn{
+    width:250px;
+    height:70px;
+
+    margin-top:50px;
+
+    border:none;
+    border-radius:6px;
+
+    background:#B89C65;
+
+    color:#FFFFFF;
+
+    font-size:24px;
+
+    cursor:pointer;
+}
+
+/* SHOW MORE */
+
+.show-more-wrapper{
+    margin-top:35px;
+}
+
+.show-more-btn{
+    width:231px;
+    height:61px;
+
+    border:none;
+    border-radius:5px;
+
+    background:#B89C65;
+
+    color:#FFFFFF;
+
+    font-size:25px;
+
+    cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="wishlist-section">
+
+    <h2 class="section-title">
+        Our Wishlist
+    </h2>
+
+    <div class="wishlist-wrapper">
+
+        <!-- LEFT -->
+        <div class="wishlist-left">
+
+            <div id="wishlistContainer"></div>
+
+            <!-- SHOW MORE -->
+            <div class="show-more-wrapper">
+
+                <button class="show-more-btn">
+                    Show more
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="order-review-box">
+
+            <h2>
+                Order Review
+            </h2>
+
+            <div class="review-prices">
+
+                <p>
+                    Table Price:
+                    Rs:
+                    <span id="tablePrice">
+                        1000
+                    </span>
+                </p>
+
+                <p>
+                    Menu Price:
+                    Rs:
+                    <span id="menuPrice">
+                        0
+                    </span>
+                </p>
+
+            </div>
+
+            <div class="total-price">
+
+                Total:
+                <span id="totalPrice">
+                    1000
+                </span>
+
+            </div>
+
+            <button class="reserve-btn">
+
+                Reserve to Pay
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+/* GET CONTAINER */
+
+const wishlistContainer =
+document.getElementById("wishlistContainer");
+
+/* GET STORAGE */
+
+let wishlist =
+JSON.parse(localStorage.getItem("wishlist")) || [];
+
+/* MENU TOTAL */
+
+let menuTotal = 0;
+
+/* LOOP */
+
+wishlist.forEach((item) => {
+
+    menuTotal += Number(item.price);
+
+    wishlistContainer.innerHTML += `
+
+    <div class="wishlist-restaurant-card">
+
+        <!-- IMAGE -->
+        <div class="wishlist-restaurant-image">
+
+            <img src="${item.image}" alt="">
+
+        </div>
+
+        <!-- CONTENT -->
+        <div class="wishlist-restaurant-content">
+
+            <!-- HEART -->
+            <div class="wishlist-heart-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+            </div>
+
+            <!-- TITLE -->
+            <h2 class="wishlist-food-title">
+
+                ${item.name}
+
+            </h2>
+
+            <!-- DESCRIPTION -->
+            <p class="wishlist-food-desc">
+
+                North Indian,
+                Mohali,
+                Italian,
+                BBQ
+
+            </p>
+
+            <!-- PRICE -->
+            <div class="wishlist-price-row">
+
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                <span>
+
+                    ${item.price}
+
+                </span>
+
+            </div>
+
+            <!-- ADD MORE -->
+            <div class="wishlist-add-more">
+
+                <span>Add more</span>
+
+                <span class="plus-icon">+</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+    `;
+
+});
+
+/* MENU PRICE */
+
+document.getElementById("menuPrice")
+.innerText = menuTotal;
+
+/* TOTAL PRICE */
+
+document.getElementById("totalPrice")
+.innerText = 1000 + menuTotal;
+
+</script>
+
+</body>
+</html>
